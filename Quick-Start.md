@@ -1,5 +1,4 @@
 >    class Controller_Test extends Controller {
-
 >       public function action_index() {
 >          $this->response->body(self::asd()->render());
 >       }
