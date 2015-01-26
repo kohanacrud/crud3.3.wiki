@@ -184,7 +184,7 @@
 
 ***
 
->    $crud->validation('name', array('required' => true, 'minlength' => 4, 'maxlength' => 8),
+>   $crud->validation('name', array('required' => true, 'minlength' => 4, 'maxlength' => 8),
 >                                     array('required' => 'Это поле обязательно для заполнения',
 >                                             'minlength' => 'Логин должен быть минимум 4 символа',
 >                                             'maxlength' => 'Максимальное число символов - 8'));
