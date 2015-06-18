@@ -70,7 +70,7 @@
 
 ***
 
->     $crud->callback_befor_edit('call_bef_edit');
+>     $crud->callback_before_edit('call_bef_edit');
 
 >     public static function call_bef_edit ($new_array = null, $old_array = null) {
 >         return $new_array;
